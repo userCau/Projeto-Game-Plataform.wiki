@@ -22,3 +22,6 @@ Em Jump Switch, o jogador controla um personagem em um mundo 2D de plataforma on
 
 * Gráficos em pixel-art.
 
+## Concorrência
+
+Um dos jogos que inspirou Jump Switch foi Celeste, um plataforma 2D de puzzles, No entanto, nosso jogo se diferencia pela sua mecânica única de troca de blocos por cor a cada pulo, sendo algo mais arcade e sem uma história por trás.
