@@ -1,3 +1,5 @@
+## Visão Geral
+
 * Público-alvo: Pessoas que curtem jogos de puzzle e plataforma, livre para todas as idades.
 
 * Tipo de jogo: Puzzle plataforma 2D.
