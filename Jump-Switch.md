@@ -28,7 +28,7 @@ Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampow
 
 ## Gestão de Escopo
 
-## Funcionalidades Luz Verde (Essenciais)
+### Funcionalidades Luz Verde (Essenciais)
 
 * Mecânica de troca de blocos por pulo (cores alternando).
 
@@ -40,7 +40,7 @@ Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampow
 
 * Estética minimalista com blocos coloridos claros.
 
-## Funcionalidades Luz Amarela (Desejáveis)
+### Funcionalidades Luz Amarela (Desejáveis)
 
 * Novos tipos de blocos com comportamentos diferentes (ex: blocos que só aparecem após dois pulos, blocos que se movem).
 
@@ -50,7 +50,7 @@ Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampow
 
 * Sistema de tempo por fase (para speedrun).
 
-## Funcionalidades Luz Vermelha (Extras/Futuros)
+### Funcionalidades Luz Vermelha (Extras/Futuros)
 
 * Editor de fases (modo criativo).
 
