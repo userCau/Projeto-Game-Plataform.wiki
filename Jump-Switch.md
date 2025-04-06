@@ -12,6 +12,8 @@
 
 * Data de lançamento prevista: 01/06/2025.
 
+## Conceito Principal
+
 Em Jump Switch, o jogador controla um personagem em um mundo 2D de plataforma onde a realidade muda a cada pulo. A principal mecânica do jogo gira em torno da troca dinâmica entre blocos coloridos: ao pular, os blocos azuis desaparecem e os blocos vermelhos surgem, alterando completamente o ambiente e abrindo (ou fechando) caminhos. Essa troca de realidade desafia o jogador a pensar cada salto estrategicamente, usando o ritmo das cores para progredir pelos níveis.
 
 ## Conjunto de recursos:
