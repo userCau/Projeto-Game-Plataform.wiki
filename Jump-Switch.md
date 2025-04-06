@@ -16,7 +16,7 @@
 
 Em Jump Switch, o jogador controla um personagem em um mundo 2D de plataforma onde a realidade muda a cada pulo. A principal mecânica do jogo gira em torno da troca dinâmica entre blocos coloridos: ao pular, os blocos azuis desaparecem e os blocos vermelhos surgem, alterando completamente o ambiente e abrindo (ou fechando) caminhos. Essa troca de realidade desafia o jogador a pensar cada salto estrategicamente, usando o ritmo das cores para progredir pelos níveis.
 
-## Conjunto de recursos:
+## Conjunto de recursos
 
 * Mecânica principal de troca de blocos baseada em pulos: ao pular, uma camada de blocos (por exemplo, azuis) desaparece enquanto outra (vermelhos) aparece.
 
@@ -25,3 +25,37 @@ Em Jump Switch, o jogador controla um personagem em um mundo 2D de plataforma on
 ## Concorrência
 
 Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampowered.com/app/504230/Celeste/), um plataforma 2D de puzzles, No entanto, nosso jogo se diferencia pela sua mecânica única de troca de blocos por cor a cada pulo, sendo algo mais arcade e sem uma história por trás.
+
+## Gestão de Escopo
+
+## Funcionalidades Luz Verde (Essenciais)
+
+* Mecânica de troca de blocos por pulo (cores alternando).
+
+* Plataforma 2D com física funcional e responsiva.
+
+* Pelo menos 10 fases com dificuldade crescente.
+
+* Interface simples (menu, reiniciar fase, etc.).
+
+* Estética minimalista com blocos coloridos claros.
+
+## Funcionalidades Luz Amarela (Desejáveis)
+
+* Novos tipos de blocos com comportamentos diferentes (ex: blocos que só aparecem após dois pulos, blocos que se movem).
+
+* Introdução de novos cenários visuais (temas como floresta, ruínas, etc.).
+
+* Compatibilidade com controle (joystick).
+
+* Sistema de tempo por fase (para speedrun).
+
+## Funcionalidades Luz Vermelha (Extras/Futuros)
+
+* Editor de fases (modo criativo).
+
+* Compartilhamento de fases online.
+
+* Modo desafio com fases especiais desbloqueáveis.
+
+* Sistema de conquistas.
