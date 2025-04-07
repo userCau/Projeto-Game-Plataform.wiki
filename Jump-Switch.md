@@ -16,7 +16,7 @@
 
 * Número de jogadores: Um jogador.
 
-* Data de lançamento prevista: 01/06/2025.
+* Data de lançamento prevista: 28/05/2025.
 
 ## Conceito Principal
 
@@ -65,3 +65,24 @@ Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampow
 * Modo desafio com fases especiais desbloqueáveis.
 
 * Sistema de conquistas.
+
+### Cronograma
+
+**Semana 07/04/2025 - 21/04/2025**
+
+* Planejamento, protótipo da mecânica de troca de blocos, movimentação básica.
+
+**Semana 21/04/2025 - 05/05/2025**
+
+* Implementar física de plataforma e colisões.
+
+* Criar 2-3 fases de teste.
+
+**Semana 05/05/2025 - 19/05/2025**
+
+* Polimento da troca de blocos, ajustes visuais.
+
+* Interface de menu inicial e reinício de fase.
+
+
+
