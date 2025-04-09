@@ -31,9 +31,9 @@ Em Jump Switch, o jogador controla um personagem em um mundo 2D de plataforma on
 ## Função da equipe
 
 * Cauã: Responsável pela programação do jogo em GML (GameMaker Language)
-* Miguel:
-* Juliana:
-* Matheus: 
+* Miguel: Tester e Gamer-Designer das fases.
+* Juliana: Responsável pelo visual do jogo.
+* Matheus: Apoio nas mecânicas de funcionamento do jogo.
 
 
 ## Concorrência
