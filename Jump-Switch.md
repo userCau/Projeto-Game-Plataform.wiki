@@ -48,7 +48,7 @@ Um dos jogos que inspirou Jump Switch foi [_**Celeste**_](https://store.steampow
 
 * Plataforma 2D com física funcional e responsiva.
 
-* Pelo menos 4 fases com dificuldade crescente.
+* Pelo menos 3 fases com dificuldade crescente.
 
 * Interface simples (menu, reiniciar fase, etc.).
 
